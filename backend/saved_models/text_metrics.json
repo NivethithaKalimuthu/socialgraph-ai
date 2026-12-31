@@ -1,0 +1,124 @@
+{
+  "data_source": "synthetic templates, held-out templates as test set",
+  "selected_model": "tfidf_logreg",
+  "models": {
+    "majority_class": {
+      "accuracy": 0.2727,
+      "precision": 0.0545,
+      "recall": 0.2,
+      "f1": 0.0857,
+      "false_positive_rate": 0.2,
+      "false_negative_rate": 0.8,
+      "confusion_matrix": [
+        [
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          36,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "impersonation",
+        "legitimate",
+        "phishing",
+        "promotional",
+        "scam"
+      ],
+      "test_samples": 132
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.4621,
+      "precision": 0.3416,
+      "recall": 0.4417,
+      "f1": 0.3621,
+      "false_positive_rate": 0.1324,
+      "false_negative_rate": 0.5583,
+      "roc_auc": 0.7835,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0,
+          0,
+          22
+        ],
+        [
+          12,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          21,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          12
+        ]
+      ],
+      "labels": [
+        "impersonation",
+        "legitimate",
+        "phishing",
+        "promotional",
+        "scam"
+      ],
+      "test_samples": 132,
+      "best_params": {
+        "model__C": 4.0
+      },
+      "cv_f1": 0.5119,
+      "share_below_confidence_0.5": 0.697
+    },
+    "distilbert": {
+      "status": "not trained: run python -m training.train_transformer"
+    },
+    "bert": {
+      "status": "not trained: run python -m training.train_transformer --model bert-base-uncased"
+    }
+  }
+}

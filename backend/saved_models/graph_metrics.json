@@ -1,0 +1,64 @@
+{
+  "data_source": "synthetic graphs: train seed 200, validation 201, test 202",
+  "selected_model": "numpy_graphsage",
+  "models": {
+    "features_only_logreg": {
+      "accuracy": 0.9951,
+      "precision": 0.9783,
+      "recall": 1.0,
+      "f1": 0.989,
+      "false_positive_rate": 0.0063,
+      "false_negative_rate": 0.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          157,
+          1
+        ],
+        [
+          0,
+          45
+        ]
+      ],
+      "labels": [
+        "0",
+        "1"
+      ],
+      "test_samples": 203
+    },
+    "numpy_graphsage": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          158,
+          0
+        ],
+        [
+          0,
+          45
+        ]
+      ],
+      "labels": [
+        "0",
+        "1"
+      ],
+      "test_samples": 203
+    },
+    "pyg_graphsage": {
+      "status": "not trained: requires torch-geometric, run python -m training.train_pyg"
+    }
+  },
+  "group_level": {
+    "pair_precision": 0.766,
+    "pair_recall": 1.0,
+    "nmi": 0.9885,
+    "benign_club_false_positive_rate": 1.0,
+    "graphs": 5
+  }
+}

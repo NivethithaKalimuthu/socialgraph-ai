@@ -1,0 +1,107 @@
+{
+  "data_source": "synthetic (seeds 100-105)",
+  "selected_model": "random_forest",
+  "models": {
+    "random_forest": {
+      "accuracy": 0.9934,
+      "precision": 1.0,
+      "recall": 0.9706,
+      "f1": 0.9851,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0294,
+      "roc_auc": 0.9995,
+      "confusion_matrix": [
+        [
+          237,
+          0
+        ],
+        [
+          2,
+          66
+        ]
+      ],
+      "labels": [
+        "0",
+        "1"
+      ],
+      "test_samples": 305,
+      "cv_f1": 0.99,
+      "best_params": {
+        "model__max_depth": 6,
+        "model__min_samples_leaf": 3,
+        "model__n_estimators": 100
+      }
+    },
+    "xgboost": {
+      "accuracy": 0.9902,
+      "precision": 0.9851,
+      "recall": 0.9706,
+      "f1": 0.9778,
+      "false_positive_rate": 0.0042,
+      "false_negative_rate": 0.0294,
+      "roc_auc": 0.9998,
+      "confusion_matrix": [
+        [
+          236,
+          1
+        ],
+        [
+          2,
+          66
+        ]
+      ],
+      "labels": [
+        "0",
+        "1"
+      ],
+      "test_samples": 305,
+      "cv_f1": 0.9802,
+      "best_params": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 3,
+        "model__n_estimators": 300
+      }
+    },
+    "isolation_forest": {
+      "accuracy": 0.882,
+      "precision": 0.6905,
+      "recall": 0.8529,
+      "f1": 0.7632,
+      "false_positive_rate": 0.1097,
+      "false_negative_rate": 0.1471,
+      "roc_auc": 0.9375,
+      "confusion_matrix": [
+        [
+          211,
+          26
+        ],
+        [
+          10,
+          58
+        ]
+      ],
+      "labels": [
+        "0",
+        "1"
+      ],
+      "test_samples": 305
+    }
+  },
+  "feature_importance": {
+    "night_post_ratio": 0.2978,
+    "account_age_days": 0.222,
+    "avg_message_length": 0.1464,
+    "url_ratio": 0.1137,
+    "follower_following_ratio": 0.0594,
+    "duplicate_content_ratio": 0.053,
+    "followers": 0.0485,
+    "interactions_per_post": 0.0178,
+    "following": 0.0099,
+    "posts_per_day": 0.0087,
+    "reply_ratio": 0.0084,
+    "active_hour_entropy": 0.0076,
+    "median_gap_minutes": 0.0037,
+    "reciprocity": 0.0031,
+    "max_posts_per_hour": 0.0
+  }
+}

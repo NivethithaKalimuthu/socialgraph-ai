@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #070b17;
+  --color-panel: #0e1427;
+  --color-raised: #151d35;
+  --color-edge: #232d4d;
+  --color-violet: #8b5cf6;
+  --color-azure: #3b82f6;
+  --color-aqua: #22d3ee;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: radial-gradient(1000px 500px at 85% -10%, rgb(139 92 246 / 0.16), transparent),
+      radial-gradient(800px 500px at 0% 0%, rgb(34 211 238 / 0.08), transparent), var(--color-ink);
+    color: #dbe4ff;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-edge bg-panel/80 p-5 transition duration-200; box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); }
+  .card:hover { border-color: rgb(139 92 246 / 0.45); box-shadow: 0 0 24px rgb(139 92 246 / 0.14); }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white transition disabled:cursor-not-allowed disabled:opacity-50; background: linear-gradient(90deg, #7c3aed, #2563eb); }
+  .btn:hover:not(:disabled) { filter: brightness(1.15); box-shadow: 0 0 18px rgb(99 102 241 / 0.45); }
+  .btn-ghost { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-edge bg-raised px-3 py-1.5 text-sm transition hover:border-aqua/60 disabled:opacity-50; }
+  .input { @apply w-full rounded-xl border border-edge bg-ink/70 px-3 py-2 text-sm outline-none transition focus:border-aqua/70; }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wider text-slate-400; }
+}

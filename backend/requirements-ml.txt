@@ -1,0 +1,6 @@
+# Optional deep learning stack (large). Needed only for train_transformer.py and train_pyg.py.
+-r requirements.txt
+torch>=2.4
+transformers>=4.46
+accelerate>=1.0
+torch-geometric>=2.6

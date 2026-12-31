@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+frontend/dist/
+backend/var/
+backend/saved_models/transformer*/
+datasets/raw/*
+datasets/processed/*
+!**/.gitkeep
